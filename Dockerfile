@@ -1,0 +1,9 @@
+FROM python:3.11-slim
+WORKDIR /app
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+COPY app.py engine.py ./
+COPY backend ./backend
+COPY frontend ./frontend
+COPY demo_repo ./demo_repo
+CMD ["uvicorn","app:app","--host","0.0.0.0","--port","8200"]

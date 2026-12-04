@@ -1,0 +1,8 @@
+services:
+  codegraph:
+    build: .
+    ports: ['127.0.0.1:8200:8200']
+    environment: {REPO_ROOT: /repos, DATA_DIR: /data, LLM_URL: "${LLM_URL:-}", LLM_MODEL: "${LLM_MODEL:-inferflow}", LLM_API_KEY: "${LLM_API_KEY:-}"}
+    volumes: ['./demo_repo:/repos:ro','index:/data']
+volumes:
+  index:
