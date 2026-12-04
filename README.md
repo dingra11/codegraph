@@ -1,6 +1,6 @@
 # CodeGraph — Repository intelligence workspace
 
-**Local-development engineering project** · v2 · [Architecture](docs/ARCHITECTURE.md) · [Operations](docs/OPERATIONS.md)
+[Architecture](docs/ARCHITECTURE.md) · [Operations](docs/OPERATIONS.md)
 
 Python AST parsing, SQLite graph, hybrid lexical retrieval and optional LLM evidence synthesis.
 
